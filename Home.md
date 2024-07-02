@@ -1,0 +1,24 @@
+# Rank ids:
+- LeetCode: Offers a vast collection of coding problems and is considered one of the best platforms for technical interview preparation [[5](https://leetcode.com/)].
+
+- HackerRank: Provides coding challenges and competitions to help improve coding skills and prepare for interviews [[1](https://www.quora.com/What-is-the-best-website-for-preparing-for-coding-interviews-HackerRank-LeetCode-etc)].
+
+- CodeWars: Focuses on coding challenges that help improve problem-solving skills [[4](https://www.linkedin.com/pulse/beware-coding-practice-sites-interview-prep-gary-boone-phd-rhyfc)].
+
+- Exercism: Offers coding exercises in multiple programming languages with detailed solutions [[4](https://www.linkedin.com/pulse/beware-coding-practice-sites-interview-prep-gary-boone-phd-rhyfc)].
+
+- Pramp: Provides mock interviews with peers to help practice coding interviews in a real-world scenario [[6](https://snaphunt.com/advice/jobSearchAdvice/10-essential-sites-for-coding-interview-preparation)].
+
+- Codility: Offers coding tests and challenges to help improve coding skills [[6](https://snaphunt.com/advice/jobSearchAdvice/10-essential-sites-for-coding-interview-preparation)].
+
+- Educative: Offers interactive coding courses and interview preparation materials [[6](https://snaphunt.com/advice/jobSearchAdvice/10-essential-sites-for-coding-interview-preparation)].
+
+- Interview Cake: Provides detailed guides and practice problems specifically designed for coding interviews [[6](https://snaphunt.com/advice/jobSearchAdvice/10-essential-sites-for-coding-interview-preparation)].
+
+- NeetCode 150: A collection of 150 essential coding problems curated for interview preparation [[3](https://medium.com/@SunnyB/resources-for-prepping-for-interviews-dc9f23bb41fb)].
+
+- Algo Monster: A paid resource offering a structured path for learning algorithms and preparing for interviews [[3](https://medium.com/@SunnyB/resources-for-prepping-for-interviews-dc9f23bb41fb)].
+
+- Grind 75: A free resource that provides a curated list of 75 essential coding problems for interview preparation [[3](https://medium.com/@SunnyB/resources-for-prepping-for-interviews-dc9f23bb41fb)].
+
+- LeetCode Discussions: A free community-driven section on LeetCode with insights and solutions from other users [[3](https://medium.com/@SunnyB/resources-for-prepping-for-interviews-dc9f23bb41fb)].
