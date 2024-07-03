@@ -25,3 +25,11 @@
 
 # Blogs
 https://hashnode.com/@beyound3d
+**Platforms**
+- WordPress.org - Best for customization and control. Offers extensive customization options and a wide range of plugins and themes [[3](https://zapier.com/blog/best-blog-sites/)].
+- Wix - Best for drag-and-drop functionality. Ideal for users who prefer an intuitive, visual editor [[2](https://www.forbes.com/advisor/in/business/software/best-blogging-platforms/)].
+- Medium - Great for freelance writers. Focuses on writing and content with a built-in audience [[4](https://www.scripted.com/content-marketing/new-content-writing-blogging-platforms)].
+- Squarespace - Best for design flexibility and integrated e-commerce. Suitable for visually appealing blogs with potential online store integration [[6](https://writingstudio.com/blog/best-blogging-platforms/)].
+- Ghost - Best for publishing and newsletters. Provides a clean, modern interface and supports membership and subscription models [[4](https://www.scripted.com/content-marketing/new-content-writing-blogging-platforms)].
+- Substack - Ideal for newsletter-based blogging. Combines blogging with email newsletters to build a subscriber base [[6](https://writingstudio.com/blog/best-blogging-platforms/)].
+- Tumblr - Best for pop-culture content and freeform blogging. Popular for sharing multimedia content [[5](https://www.wix.com/blog/best-blogging-platforms)].
